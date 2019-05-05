@@ -1,3 +1,15 @@
+# Stuff that works with big
+
+* [Draft](https://draftin.com/), a version control and collaboration tool for writers, uses big for its presentation mode
+* [bigout](https://github.com/abenrob/bigout) exports big presentations to PDF
+* [Slidepad](http://slidepad.herokuapp.com/), a docpad server, supports big
+* [bigpy](https://github.com/harperreed/bigpy) lets you use Markdown with big by implementing it as a pre-processing step in Python
+
+## See Also
+
+* [Andy Woodruff's advice for Big presentations](https://awoodruff.github.io/big-advice/#0)
+* [Jed Schmidt's weenote is a awesome big-inspired software](https://github.com/jed/weenote)
+
 ## Awesome presentations made with big
 
 * [the demo](http://macwright.org/big/demo.html)
